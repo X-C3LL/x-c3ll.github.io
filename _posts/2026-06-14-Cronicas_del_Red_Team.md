@@ -13,6 +13,8 @@ authors:
 
 _(I wrote a book in Spanish, so this post will be in Spanish. You can use any translator from Spanish to English if you don't want to miss the post. Or just use this post to test your Duolingo skills)_
 
+**Ya está a la venta en Popular Libros:** [https://www.popularlibros.com/libro/cronicas-del-red-team_1726706](https://www.popularlibros.com/libro/cronicas-del-red-team_1726706) 
+
 Hace diez años me mudé a Galicia para trabajar en un Red Team. El tiempo vuela, y de un pestañeo me doy cuenta que ya ha pasado una década. Diez años en los que he estado dedicado única y exclusivamente a hacer ejercicios de Red Team. He tocado todos los palos: estuve en primera línea de batalla siendo operador; después caté el amargor de los puestos de leader y manager; y por último retorné a ser un tranquilo operador que sólo tiene que preocuparse de sus propios proyectos. 
 
 En los últimos años hablando con amigos y ex-compañeros de curro surgió el tema de que sería buena idea escribir un libro relatando operaciones de Red Team anonimizadas, con toda la realidad que hay detrás. Así que, después de sopesarlo durante meses con diferentes personas, decidí lanzarme a escribir un libro cortito a modo de recopilatorio de estos últimos años para que coincidiera con mi décimo aniversario en estas lides. En principio iba a ser simplemente un obsequio para aquellas personas que, de una forma u otra, me han apoyado o coincidido conmigo durante estos años. Sin embargo, me han acabado convenciendo de que mejor hiciera bien las cosas y lo pusiera a la venta porque es un tema interesante y a otras personas le puede servir.
