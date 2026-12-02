@@ -5,12 +5,19 @@ permalink: stuff.html
 ---
 
 # Slides
+__::__ [Tickets Please](https://github.com/X-C3LL/congresos-slides/blob/master/Ticket%20Please-EuskalHack2026.pdf) __::__ EuskalHack IX (2026)<br>
 __::__ [Offensive VBA](https://github.com/X-C3LL/congresos-slides/blob/master/Offensive%20VBA.pdf) __::__ EuskalHack VII (2024)<br>
 __::__ [Red Team: convertir la improvisación en arte](https://github.com/X-C3LL/congresos-slides/blob/master/Red%20Team%20convertir%20la%20improvisaci%C3%B3n%20en%20arte-6.pdf) __::__ h-c0n V Edition (2023)<br>
 __::__ [Demystifying Disable_functions](https://github.com/X-C3LL/congresos-slides/blob/master/Demystifying%20Disable_functions%20(EUSKALHACK%20V).pdf) __::__ EuskalHack V (2022)<br>
 __::__ [Técnicas antidebugging en JavaScript (browsers)](https://github.com/X-C3LL/congresos-slides/blob/master/ANtidebugging-JS-PDF.pdf) __::__ EuskalHack III (2018)<br>
 
 # Articles published on other websites
+__::__ [
+A story of wifi secrets, UART lockdowns and a damaged flash memory chip](https://adepts.of0x.cc/eufy-homestation2-firmware/) (2026) __::__<br>
+__::__ [
+From your doorbell to your home network](https://adepts.of0x.cc/eufy-doorbell-hacking/) (2026) __::__<br>
+__::__ [
+Mixing watering hole attacks with history leak via CSS ](https://adepts.of0x.cc/vba-rwx-addendum/) (2024) __::__<br>
 __::__ [
 VBA: overwriting R/W/X memory in a reliable way](https://adepts.of0x.cc/vba-rwx-addendum/) (2024) __::__<br>
 __::__ [
